@@ -1,0 +1,19 @@
+# Ignore Machine Learning Models (Too large for GitHub web upload)
+models/*.joblib
+
+# Ignore Data files if they get too large (Optional, but good practice)
+data/*.csv
+
+# Python environment and cache
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+.pytest_cache/
+
+# Streamlit
+.streamlit/
+
+# Jupyter
+.ipynb_checkpoints/
